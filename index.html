@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pixel Arcade: jugá a la viborita clásica en el navegador. Récord guardado, niveles de velocidad y controles táctiles.">
+  <title>Pixel Arcade · Snake retro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <main class="arcade">
+    <h1 class="marquesina">PIXEL<br>ARCADE</h1>
+
+    <div class="maquina">
+      <div class="marcador">
+        <p>PUNTOS <strong id="puntos">0</strong></p>
+        <p>NIVEL <strong id="nivel">1</strong></p>
+        <p>RÉCORD <strong id="record">0</strong></p>
+      </div>
+
+      <div class="pantalla">
+        <canvas id="juego" width="400" height="400" aria-label="Tablero del juego Snake"></canvas>
+        <div class="capa" id="capa">
+          <p id="mensaje">INSERT COIN</p>
+          <button id="jugar">Jugar</button>
+        </div>
+      </div>
+
+      <!-- Controles táctiles para celular -->
+      <div class="pad" aria-label="Controles">
+        <button data-dir="arriba" aria-label="Arriba">▲</button>
+        <button data-dir="izquierda" aria-label="Izquierda">◀</button>
+        <button data-dir="abajo" aria-label="Abajo">▼</button>
+        <button data-dir="derecha" aria-label="Derecha">▶</button>
+      </div>
+      <p class="ayuda">Flechas o WASD para moverte · Espacio para pausar</p>
+    </div>
+  </main>
+  <footer class="pie">Pixel Arcade · Proyecto de práctica con Canvas, eventos de teclado y localStorage</footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
