@@ -4,7 +4,7 @@
 
 La viborita (Snake) clásica en estética arcade retro: niveles de velocidad, récord guardado y controles táctiles para celular.
 
-**🔗 Demo en vivo:** https://rumenco1221.github.io/pixel-arcade/
+**🔗 Demo en vivo:** https://estela-oviedo-data.github.io/pixel-arcade/
 
 ![Captura de Pixel Arcade en escritorio](images/captura-escritorio.png)
 
@@ -55,7 +55,7 @@ pixel-arcade/
 
 ## ▶️ Cómo verlo
 
-1. Descargá o cloná el repositorio: `git clone https://github.com/Rumenco1221/pixel-arcade.git`
+1. Descargá o cloná el repositorio: `git clone https://github.com/estela-oviedo-data/pixel-arcade.git`
 2. Abrí `index.html` con doble clic, o usá la extensión **Live Server** de VS Code.
 
 ## ✅ Pruebas
@@ -77,7 +77,7 @@ Verifica SEO básico, semántica, accesibilidad de imágenes y que existan los a
 ## 👩‍💻 Autora
 
 **Estela Oviedo Cortez** — Desarrolladora Full Stack en formación.
-[LinkedIn](https://www.linkedin.com/in/estela-oviedo-cortez-796303228) · [GitHub](https://github.com/Rumenco1221)
+[LinkedIn](https://www.linkedin.com/in/estela-oviedo-cortez-796303228) · [GitHub](https://github.com/estela-oviedo-data)
 
 ## 📄 Licencia
 
